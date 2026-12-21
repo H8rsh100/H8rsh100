@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=53" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=53" />
-  <img alt="H8rsh100's GitHub profile" src="dark_mode.svg?v=53" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=54" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=54" />
+  <img alt="H8rsh100's GitHub profile" src="dark_mode.svg?v=54" />
 </picture>
 
 <!--
